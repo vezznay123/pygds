@@ -1,0 +1,17 @@
+# Ignore clasp configuration (contains Script ID)
+.clasp.json
+
+# Ignore local credentials
+credentials.json
+.credentials/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

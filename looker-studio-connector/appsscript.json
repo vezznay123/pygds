@@ -1,0 +1,26 @@
+{
+  "timeZone": "America/New_York",
+  "dependencies": {
+    "libraries": [
+      {
+        "userSymbol": "OAuth2",
+        "version": "43",
+        "libraryId": "1B7FSrk5Zi6L1rSxxTDgDEUsPzlukDsi4KGuTMorsTQHhGBzBkMun4iDF"
+      }
+    ]
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "dataStudio": {
+    "name": "Pi Datametrics",
+    "logoUrl": "https://www.pi-datametrics.com/wp-content/uploads/2021/03/pi-datametrics-logo.png",
+    "company": "Pi Datametrics",
+    "companyUrl": "https://www.pi-datametrics.com",
+    "addOnUrl": "https://www.pi-datametrics.com",
+    "supportUrl": "https://www.pi-datametrics.com/support",
+    "description": "Connect your Pi Datametrics data to Google Looker Studio for powerful SEO reporting and visualization. Access search rankings, visibility indexes, search volume data, and more.",
+    "sources": ["piDatametrics"],
+    "authType": ["OAUTH2"],
+    "feeType": ["NONE"]
+  }
+}
